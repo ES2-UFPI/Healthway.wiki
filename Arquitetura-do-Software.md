@@ -4,7 +4,7 @@ A arquitetura do projeto Healthway segue uma organização **top-down**, estrutu
 
 <div align="center">
 
-![image](https://github.com/user-attachments/assets/c25a3462-3621-45a0-a122-dfaf79351344)
+![Healthway drawio](https://github.com/user-attachments/assets/3a584add-44f5-4252-966f-d09825f8ffd7)
 
 </div>
 
@@ -50,7 +50,7 @@ O projeto irá utilizar as seguintes tecnologias para implementação:
 |--------------|----------|----------|
 |Cliente       |Flutter   |Dart      |
 |API           |Node.js   |JavaScript|
-|Banco de Dados|Firebase  |NOSQL     |
+|Banco de Dados|Firebase  |NoSQL     |
 
 Outras tecnologias e serviços utilizados para desenvolvimento e implantação:
 
