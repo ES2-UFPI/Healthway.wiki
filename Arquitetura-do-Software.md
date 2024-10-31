@@ -40,7 +40,7 @@ A aplicação Healthway adota uma arquitetura em camadas, com divisão modular p
 ## Diagrama de Implantação
 
 O diagrama consiste em três camadas: a **Camada de Apresentação (Cliente)**, que utiliza dispositivos móveis com Flutter para oferecer uma interface de usuário que permite login, monitoramento de progresso e outras funcionalidades, comunicando-se de forma segura com a camada de negócios via API.
-A **Camada de Negócios (Lógica)**, hospedada em um servidor Node.js na nuvem, que gerencia as operações do Healthway utilizando os padrões Facade e Chain of Responsibility para processar requisições, além de interagir com o Firebase para manipulação de dados.
+A **Camada de Negócios (Lógica)**, hospedada em um servidor Node.js na nuvem utilizando Railway, que gerencia as operações do Healthway utilizando os padrões Facade e Chain of Responsibility para processar requisições, além de interagir com o Firebase para manipulação de dados.
 A **Camada de Dados (Banco de Dados)**, que utiliza o Firebase para armazenar e persistir informações de usuários, dados de saúde e outras informações relevantes, implementando o Firebase Authentication para garantir a segurança e privacidade das sessões dos usuários.
 
 ## Definição Tecnológica
