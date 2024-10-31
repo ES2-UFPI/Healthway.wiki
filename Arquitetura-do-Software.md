@@ -1,7 +1,8 @@
 ## Visão Geral
 
 A arquitetura do projeto Healthway segue uma organização **top-down**, estruturada em camadas e dividida em módulos para facilitar a manutenção e o desenvolvimento. A camada de apresentação (cliente) é responsável pela interação direta com o usuário, oferecendo uma interface intuitiva para profissionais de nutrição e pacientes. Essa camada se comunica diretamente com a camada de negócio por meio da API do **Healthway** para realizar autenticação e requisitar dados. A camada de negócio processa essas solicitações, aplicando as regras de negócio, como a validação de informações e o acompanhamento de planos alimentares e condições físicas dos pacientes. A camada de dados, por sua vez, é responsável pelo armazenamento e recuperação de todas as informações, garantindo uma gestão eficiente e segura dos dados dos pacientes e profissionais. Bibliotecas e módulos de terceiros são integrados conforme necessário, respeitando regras de comunicação que asseguram a interoperabilidade entre os sistemas, quando aplicável. O uso de padrões arquiteturais, como o **Chain of Responsibility** na camada de negócio, otimiza a modularidade e simplifica a interação entre as camadas, melhorando a escalabilidade e a segurança do sistema.
-
+| Imagem 1 |
+|:----------:|
 ![image](https://github.com/user-attachments/assets/c25a3462-3621-45a0-a122-dfaf79351344)
 ___
 ## Detalhamento dos Módulos
