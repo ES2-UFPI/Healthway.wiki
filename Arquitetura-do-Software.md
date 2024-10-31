@@ -1,16 +1,6 @@
 ## Visão Geral
 
-O projeto será construído em uma arquitetura baseada em camadas, com uma pequena modificação na tradicional arquitetura de três camadas, adicionando uma nova camada que utiliza o padrão de projeto Facade. A estrutura inclui as seguintes camadas:
-
-- **Camada de Apresentação (Cliente):** Responsável por interagir diretamente com a fachada do projeto, fornecendo a interface com o usuário para profissionais de nutrição e pacientes.
-
-- **Camada de Fachada:** Implementando o padrão **Facade**, esta camada serve como uma interface simplificada entre a camada de apresentação e o restante do sistema. A fachada se comunica com a API do **Healthway** para realizar requisições de dados e autenticação, simplificando a comunicação com a camada cliente.
-
-- **Camada de Negócio (Lógica):** Recebe as requisições da camada de fachada e executa as regras de negócio do sistema, como a validação de informações, gerenciamento de consultas e acompanhamento de planos alimentares.
-
-- **Camada de Dados (Banco de Dados):** Esta camada é responsável pelo armazenamento e recuperação de todas as informações do **Healthway**. A camada de lógica realiza as operações de acesso aos dados, garantindo que as informações dos pacientes e profissionais sejam gerenciadas de maneira eficiente e segura.
-
-Essa estrutura facilita a manutenção e a escalabilidade da aplicação, assegurando uma interface de fácil uso e uma organização clara entre as responsabilidades das camadas.
+O projeto será desenvolvido com uma arquitetura baseada em camadas, modificando a tradicional arquitetura de três camadas para incluir uma camada extra que utiliza o padrão **Facade**. A camada de apresentação (cliente) é responsável por interagir diretamente com a interface da aplicação, acessando a camada de fachada que atua como um intermediário simplificado, utilizando a API do **Healthway** para gerenciar requisições e autenticação. A camada de negócios processa essas requisições, aplicando as regras de negócio, como validação de dados, agendamento de consultas e monitoramento de planos alimentares e condições físicas dos pacientes. Por fim, a camada de dados é responsável pelo armazenamento e recuperação de todas as informações da plataforma, garantindo que os dados de pacientes e profissionais sejam gerenciados de forma eficiente e segura.
 ___
 ## Detalhamento dos Módulos
 ___
