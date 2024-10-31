@@ -6,47 +6,56 @@ A arquitetura do projeto Healthway segue uma organização **top-down**, estrutu
 ___
 ## Detalhamento dos Módulos
 
-A aplicação Healthway está organizada em uma arquitetura baseada em camadas, com uma divisão modular clara para garantir a separação de responsabilidades e a escalabilidade do projeto. O detalhamento a seguir aborda os principais módulos, suas funcionalidades, classes e os padrões de projeto aplicados para otimizar a interação entre as camadas.
+A aplicação Healthway adota uma arquitetura em camadas, com divisão modular para facilitar manutenção e escalabilidade. A arquitetura inclui a camada de apresentação que interage com a camada de negócio por meio de uma interface única, implementando o padrão **Facade** para simplificar a comunicação. A seguir, o detalhamento dos principais módulos, incluindo suas funcionalidades e os padrões de projeto aplicados.
+
+---
 
 ### 1. **Camada de Apresentação (Cliente)**
-   - **Descrição:** Implementada com Flutter, essa camada é responsável pela interface com o usuário, tanto para profissionais de nutrição quanto para pacientes. Ela fornece um ambiente interativo para que os usuários possam agendar consultas, acessar planos alimentares, e monitorar o progresso físico e nutricional.
-
+   - **Descrição:** Implementada com Flutter, a camada de apresentação fornece a interface do usuário para profissionais de nutrição e pacientes, permitindo que eles agendem consultas, acompanhem planos alimentares e monitorem seu progresso.
+   - **Funcionalidades Principais:**
+      - **Autenticação de Usuário:** Tela de login e cadastro para pacientes e profissionais.
+      - **Dashboard:** Exibição gráfica dos dados de saúde e nutrição.
    - **Padrão de Projeto Utilizado:** 
-      - **Facade:** A camada de apresentação se comunica com a camada de fachada por meio de um ponto de acesso unificado, simplificando as requisições e abstraindo a complexidade da comunicação com o backend.
-  
-### 2. **Camada de Fachada**
-   - **Descrição:** Esta camada, implementada com Node.js, aplica o padrão **Facade** para servir como uma interface simplificada entre a camada de apresentação e a camada de negócios. A fachada organiza as requisições de dados e autenticação, transmitindo-as para os módulos adequados no backend.
+      - **Observer (ou Event Listener):** Atualiza a interface do usuário com alterações em tempo real, sincronizando os dados de progresso e agendamento com a camada de apresentação.
+---
+
+### 2. **Camada de Negócios (Lógica)**
+   - **Descrição:** Implementada com Node.js, a camada de negócios recebe as requisições da camada de apresentação por meio do **Facade**, que atua como um ponto de acesso unificado. A lógica de negócios inclui operações como a validação de dados, o gerenciamento de consultas e o acompanhamento de planos alimentares e progresso dos pacientes.
    - **Funcionalidades Principais:**
-      - **Processamento de Autenticação:** Recebe as credenciais do usuário e faz a verificação junto ao Firebase.
-      - **Interface de Acesso aos Dados do Paciente:** Centraliza a obtenção de informações e planos alimentares.
+      - **Validação e Processamento de Dados:** Aplica regras de negócio para verificar a consistência dos dados dos usuários.
+      - **Acompanhamento de Planos Alimentares:** Fornece ao paciente o plano alimentar atual criado pelo seu nutricionista.
    - **Padrão de Projeto Utilizado:**
-      - **Facade:** A fachada atua como um ponto de acesso único, coordenando todas as requisições e enviando as respostas para a camada de apresentação sem expor a complexidade dos módulos internos.
-   - **Diagrama de Atividades (Exemplo):**
-      - Diagrama detalha as etapas do processo de autenticação e de consulta de dados do paciente, da requisição à resposta.
+      - **Facade:** Implementado como uma interface única para interações com a camada de apresentação. Esse módulo encapsula a complexidade das operações internas, como autenticação e gestão de dados, oferecendo uma API simplificada para o cliente.
+      - **Chain of Responsibility:** Organiza o fluxo de requisições específicas da lógica de negócios, permitindo que diferentes módulos tratem diferentes tipos de solicitações, como atualizações de progresso e agendamento.
 
-### 3. **Camada de Negócios (Lógica)**
-   - **Descrição:** A camada lógica é implementada em Node.js e recebe as requisições da fachada, aplicando as regras de negócio da aplicação. Esta camada é responsável pelo gerenciamento de consultas, validação de dados e processamento de planos alimentares e dados físicos dos pacientes.
+---
+
+### 3. **Camada de Dados (Banco de Dados)**
+   - **Descrição:** Gerida pelo Firebase, a camada de dados é responsável por persistir e recuperar informações, incluindo dados de usuários, registros de consultas e informações de acompanhamento.
    - **Funcionalidades Principais:**
-      - **Gerenciamento de Consultas:** Controle de agendamentos e integração com a camada de dados para salvar informações.
-      - **Validação e Processamento de Dados:** Implementa regras de negócio para validação de entradas do usuário e cálculos de acompanhamento de progresso.
-      - **Atualização e Acompanhamento dos Planos Alimentares:** Gerencia a criação, atualização e acompanhamento dos planos de nutrição.
-   - **Padrão de Projeto Utilizado:**
-      - **Chain of Responsibility:** Para processar diferentes tipos de requisições (como agendamento de consultas, acompanhamento e atualização de dados), a lógica usa uma cadeia de responsabilidades para direcionar cada tipo de requisição ao módulo correto.
-   - **Diagrama de Sequência e Atividades (Exemplo):**
-      - **Diagrama de Sequência:** Ilustra a requisição de agendamento de consulta desde a fachada até a gravação dos dados no Firebase.
-      - **Diagrama de Atividades:** Mostra o fluxo do gerenciamento de planos alimentares, desde a solicitação do paciente até a resposta com recomendações atualizadas.
+      - **Autenticação e Gerenciamento de Sessões:** Usa o Firebase Authentication para oferecer segurança e integridade dos dados.
+      - **Armazenamento de Dados de planos alimentares:** Salva todas as informações sobre dados de planos alimentares.
+      - **Sincronização em Tempo Real:** Garante que dados atualizados sejam refletidos na interface de usuário em tempo real.
+   - **Integração com Outras Camadas:** A camada de negócios acessa o Firebase diretamente para operações CRUD, enquanto o Facade organiza as requisições de forma simplificada.
 
-### 4. **Camada de Dados (Banco de Dados)**
-   - **Descrição:** Implementada com Firebase, essa camada é responsável pelo armazenamento e recuperação de todos os dados da aplicação. Inclui dados pessoais, históricos de consulta, planos alimentares e registros de progresso dos pacientes.
-   - **Funcionalidades Principais:**
-      - **Autenticação e Gerenciamento de Sessões:** Utiliza o sistema de autenticação do Firebase para garantir a segurança e a privacidade dos dados dos usuários.
-      - **Armazenamento de Dados de Consultas e Planos Alimentares:** Salva informações sobre cada consulta, plano de acompanhamento e relatórios de progresso.
-   - **Integração com Outras Camadas:**
-      - A camada lógica acessa o Firebase para persistir dados e recuperá-los quando necessário, garantindo uma comunicação eficiente e segura entre os módulos.
-
-Essa divisão modular proporciona uma estrutura flexível, escalável e organizada para o Healthway, facilitando o desenvolvimento e a manutenção da aplicação.
+---
 ___
 ## Diagrama de Implantação
+
+O diagrama consiste em três camadas: a **Camada de Apresentação (Cliente)**, que utiliza dispositivos móveis com Flutter para oferecer uma interface de usuário que permite login, monitoramento de progresso e outras funcionalidades, comunicando-se de forma segura com a camada de negócios via API.
+A **Camada de Negócios (Lógica)**, hospedada em um servidor Node.js na nuvem, que gerencia as operações do Healthway utilizando os padrões Facade e Chain of Responsibility para processar requisições, além de interagir com o Firebase para manipulação de dados.
+A **Camada de Dados (Banco de Dados)**, que utiliza o Firebase para armazenar e persistir informações de usuários, dados de saúde e outras informações relevantes, implementando o Firebase Authentication para garantir a segurança e privacidade das sessões dos usuários.
 ___
 ## Definição Tecnológica
+O projeto irá utilizar as seguintes tecnologias para implementação:
+
+Tecnologia	Linguagem
+Cliente	Flutter	Dart
+API	Node.js	JavaScript
+Banco de Dados	Firebase	NOSQL
+Podemos definir também outras tecnologias e serviços que iremos utilizar para desenvolver e implantar:
+
+Visual Studio Code: editor de código-fonte;
+Heroku: servidor para implantação da API;
+Netlify: servidor para implantação da versão Web.
 ___
