@@ -1,12 +1,12 @@
 ## Introdução
-Para testar aplicações Node.js com Express, as seguintes ferramentas são utilizadas:
+Para testar aplicações aplicação Node.js com Express.js, as seguintes ferramentas são utilizadas:
 
 1. **Jest** - Framework de testes completo.
 2. **Supertest** - Para testes de endpoints HTTP.
 
-### 1. Configuração do Ambiente de Teste
+## 1. Configuração do Ambiente de Teste
 
-#### Passo 1: Instalar as dependências
+### Passo 1: Instalar as dependências
 
 Execute os comandos abaixo para instalar o Express, Jest e Supertest no seu projeto:
 
@@ -15,7 +15,7 @@ npm install express
 npm install --save-dev jest supertest
 ```
 
-#### Passo 2: Configurar o Jest
+### Passo 2: Configurar o Jest
 
 Adicione um script de teste no seu `package.json`:
 
@@ -25,7 +25,7 @@ Adicione um script de teste no seu `package.json`:
 }
 ```
 
-### 2. Criar uma API Simples com Express
+## 2. Criar uma API Simples com Express
 
 Crie um arquivo `app.js` com uma API básica para exemplificar os testes:
 
