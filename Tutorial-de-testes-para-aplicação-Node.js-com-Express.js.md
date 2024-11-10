@@ -28,7 +28,7 @@ No package.json, adicione scripts para rodar os testes, com e sem cobertura:
 
 ## 2. Criar uma API Simples com Express
 
-Crie um arquivo `app.js` com uma API básica, incluindo um endpoint para soma e uma função separada para testes unitários:
+Crie um arquivo `app.js` com uma API básica para exemplificar os testes, incluindo um endpoint para soma e uma função separada para testes unitários:
 
 ```javascript
 // app.js
