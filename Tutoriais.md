@@ -3,17 +3,17 @@
 ## Node.js e Express
 ## Firebase
 
-# 1. Criando um novo projeto flutter:
+## 1. Criando um novo projeto flutter:
 
 no terminal:
 
 flutter create <nomedoprojeto>
 
-# 2. Abra o projeto no editor de sua preferencia
+## 2. Abra o projeto no editor de sua preferencia
 
-# 3. No firebase logado, crie um novo projeto, após isso selecione o sistema operacional mobile que deseja integrar:
+## 3. No firebase logado, crie um novo projeto, após isso selecione o sistema operacional mobile que deseja integrar:
 
-# 3.1 Para android: 
+## 3.1 Para android: 
 
 <img width="433" alt="Captura de Tela 2024-11-10 às 20 22 03" src="https://github.com/user-attachments/assets/96c2f21f-ce9a-4f3c-9bdc-44b0749b4bb2">
 
@@ -32,17 +32,17 @@ android {
 
 o nome do pacote é: com.example.appfirebase
 
-# 4. Baixe o arquivo google-services.json
-# cole-o na pasta raiz app
+## 4. Baixe o arquivo google-services.json
+## cole-o na pasta raiz app
 
-# 5. depois cole essa linha nos arquivos build.gradle no diretorio raiz app e settings.gradle em plugins 
+## 5. depois cole essa linha nos arquivos build.gradle no diretorio raiz app e settings.gradle em plugins 
 
 id 'com.google.gms.google-services' version '4.4.2' apply false
 
 
-# Para integracao ios: 
+## Para integracao ios: 
 
-# 1. Cole o nome do pacote encontrado no arquivo: ios/Runner.xcodeproj/project.xcworkspace
+## 1. Cole o nome do pacote encontrado no arquivo: ios/Runner.xcodeproj/project.xcworkspace
 
 busque por PRODUCT_BUNDLE_IDENTIFIER 
 
