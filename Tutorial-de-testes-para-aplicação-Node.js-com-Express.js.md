@@ -1,5 +1,5 @@
 ## Introdução
-Para testar aplicações aplicação Node.js com Express.js, as seguintes ferramentas são utilizadas:
+Para testar aplicações Node.js com Express.js, as seguintes ferramentas são utilizadas:
 
 1. **Jest** - Framework de testes completo.
 2. **Supertest** - Para testes de endpoints HTTP.
