@@ -11,6 +11,7 @@ Para testar aplicações Node.js com Express.js, as seguintes ferramentas são u
 Execute os comandos abaixo para instalar o Express, o Jest e o Supertest no seu projeto:
 
 ```bash
+npm install express
 npm install -D jest supertest
 ```
 
