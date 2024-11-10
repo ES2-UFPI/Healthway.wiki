@@ -8,20 +8,25 @@ Para testar aplicações aplicação Node.js com Express.js, as seguintes ferram
 
 ### Passo 1: Instalar as dependências
 
-Execute os comandos abaixo para instalar o Express, Jest e Supertest no seu projeto:
+Execute os comandos abaixo para instalar o Jest e o Supertest no seu projeto:
 
 ```bash
-npm install express
-npm install --save-dev jest supertest
+npm install -D jest supertest
 ```
 
 ### Passo 2: Configurar o Jest
 
 Adicione um script de teste no seu `package.json`:
-
+- Para executar os testes sem cobertura:
 ```json
 "scripts": {
   "test": "jest"
+}
+```
+- Para gerar relatórios de cobertura:
+```json
+"scripts": {
+  "test": "jest --coverage"
 }
 ```
 
@@ -51,7 +56,7 @@ app.post('/api/soma', (req, res) => {
 module.exports = app;
 ```
 
-### 3. Escrever Testes
+## 3. Escrever Testes
 
 Crie uma pasta chamada `tests` e, dentro dela, um arquivo `app.test.js` para os testes.
 
@@ -91,7 +96,7 @@ describe('Testando API com Jest e Supertest', () => {
 });
 ```
 
-### 4. Executar os Testes
+## 4. Executar os Testes
 
 Para rodar os testes, execute o comando:
 
@@ -101,17 +106,8 @@ npm test
 
 O Jest irá processar os arquivos de teste e fornecer um relatório dos resultados.
 
-### Explicação dos Testes
+## Explicação dos Testes
 
 - **`GET /api`**: Verifica se o endpoint `/api` retorna uma mensagem de sucesso.
 - **`POST /api/soma`**: Testa o cálculo da soma dos números fornecidos.
 - **Teste de Erro**: Valida a resposta ao enviar dados inválidos, garantindo que a API responde com o código de erro correto e uma mensagem adequada.
-
-### Dicas Adicionais
-
-- **Separação de Arquivos**: Separe o código do servidor do app para facilitar os testes. No exemplo acima, o arquivo `app.js` define o aplicativo, enquanto `server.js` pode ser o ponto de entrada do servidor.
-- **Cobertura de Código**: Configure o Jest para gerar relatórios de cobertura executando `jest --coverage`.
-
-### Conclusão
-
-Com Jest e Supertest, você pode escrever testes de forma simples e eficaz para APIs construídas com Node.js e Express. Estes testes garantem que sua API está funcionando conforme esperado e facilitam a detecção de erros conforme a aplicação evolui.
