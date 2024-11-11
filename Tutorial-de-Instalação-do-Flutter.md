@@ -1,3 +1,4 @@
+# [Vídeo aula (Kauã)](https://drive.google.com/file/d/1osBLnyRJY3BVQPhzbRWc248Q2RsB8OC1/view?usp=sharing)
 
 # Instalando o Visual Studio Code e Flutter
 
