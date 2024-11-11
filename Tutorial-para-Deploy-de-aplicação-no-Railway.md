@@ -1,11 +1,10 @@
-## Railway
-Pré-requisitos:
+##Pré-requisitos:
 - Conta do GitHub
 - Conta no Railway
 - Projeto em Node.js
 - Um arquivo principal, como index.js ou app.js, configurado para iniciar o servidor.
 
-Passo a Passo para Deploy:
+##Passo a Passo para Deploy:
 - Crie um novo projeto no Railway e selecione **Deploy** from **GitHub repo**.
 - Autorize o Railway a acessar sua conta no GitHub e selecione o repositório do projeto.
 - Automaticamente o Railway começará a fazer o Build e o Deploy da aplicação, quando o processo for concluído, o Railway fornecerá uma URL pública para acessar a aplicação.
