@@ -1,5 +1,5 @@
 ## Pré-requisitos:
-- Conta do GitHub
+- Conta no GitHub
 - Conta no Railway
 - Projeto em Node.js
 - Um arquivo principal, como index.js ou app.js, configurado para iniciar o servidor.
