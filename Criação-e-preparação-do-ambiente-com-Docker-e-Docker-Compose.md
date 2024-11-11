@@ -32,6 +32,7 @@ Em distros não baseadas no Debian os comandos são distintos, mas o processo é
 Quando nossa aplicação é formada por mais de uma imagem docker, nós utilizamos o docker compose para rodar as duas imagens juntas como uma única aplicação. É o que ocorrerá nesse projeto já que teremos uma imagem para o Node.js (backend) e outra imagem para o Flutter(frontend). Cada uma das partes do projeto terá seu próprio arquivo Dockerfile. Nesse arquivo estão as intruções para a criação das imagens docker. Criados esses arquivos Dockerfile o docker compose usará o conteúdo destes para criar uma imagem para toda a aplicação. O docker compose surge num projeto com a criação do arquivo docker-compose.yml na raiz do projeto e a execução do projeto com esse arquivo é a seguinte:
 
 ```docker compose up --build```
+
 ps: o docker compose não era instalado junto com o Docker em versões mais antigas deste.
 
 ## Estruturando o projeto
