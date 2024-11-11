@@ -57,3 +57,5 @@ projeto/
     └── lib/
         └── main.dart
 ```
+## Vídeo com um exemplo de projeto
+[Link](https://drive.google.com/file/d/1V7tyGrc7y0EBZF-TACR_lTgkuWYtuUSm/view?usp=sharing)
