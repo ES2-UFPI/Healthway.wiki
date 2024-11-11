@@ -3,7 +3,7 @@
 
 no terminal:
 
-flutter create <nomedoprojeto>
+flutter create "nomedoprojeto"
 
 ## 2. Abra o projeto no editor de sua preferencia
 
