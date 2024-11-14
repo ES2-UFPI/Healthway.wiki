@@ -9,4 +9,4 @@ Welcome to the Healthway wiki!
   - [Deploy de aplicação no Railway](https://github.com/ES2-UFPI/Healthway/wiki/Tutorial-para-Deploy-de-aplica%C3%A7%C3%A3o-no-Railway)
 --------------------
 Product Backlog
-https://docs.google.com/spreadsheets/d/1L4MnEtWA1Y70d5UkDTP9qb6m1fYWCh7G16UctHWcByU/edit?usp=sharing
+https://docs.google.com/spreadsheets/d/1UA9uAjBHIqgXoUSdJKrHBkGCfC23tGFJaA7rmq-6_6w/edit?usp=sharing
