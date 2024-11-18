@@ -1,7 +1,7 @@
 Welcome to the Healthway wiki!
 - [ERSw](https://1drv.ms/w/s!AutSOWIdX4h6g9EpB1SepjWHcFnC6A?e=CxuUfn)
 - [Arquitetura do Software](https://github.com/ES2-UFPI/Healthway/wiki/Arquitetura-do-Software)
-- [Planejamento das Sprins](https://github.com/ES2-UFPI/Healthway/wiki/Planejamento-da-Sprint)
+- [Planejamento das Sprints](https://github.com/ES2-UFPI/Healthway/wiki/Planejamento-da-Sprint)
 - Tutoriais:
   - [Criação e preparação do ambiente com Docker e Docker Compose](https://github.com/ES2-UFPI/Healthway/wiki/Tutorial-de-cria%C3%A7%C3%A3o-e-prepara%C3%A7%C3%A3o-do-ambiente-com-Docker-e-Docker-Compose)
   - [Instalação do Flutter](https://github.com/ES2-UFPI/Healthway/wiki/Tutorial-de-Instala%C3%A7%C3%A3o-do-Flutter)
