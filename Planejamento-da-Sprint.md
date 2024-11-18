@@ -1,4 +1,12 @@
 # Planejamento das Sprints
+## Informações da sprint
+| **Descrição**| **Valor**|
+|:-------------|:---------|
+|**Data de início**| 14/11/2024|
+|**Data do fim**| 28/11/2024|
+|**Total de pontos**| 80|
+|**Líder**| [Lucas Herlon](https://github.com/lucasherlon)|
+
 | **Backlog item**   | **Atividade**     | **Issues**      | **Pontos**    | **Finalizada** |
 |:-------------------|:-----------------|----------------:|---------------|----------------|
 |**PB-1: Listagem de nutricionistas**|Modelagem do banco de dados para guardar os dados dos nutricionistas||4|
