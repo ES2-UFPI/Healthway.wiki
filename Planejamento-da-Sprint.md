@@ -20,5 +20,5 @@
 |**PB-4: Visualização do perfil do paciente**|Criar a interface de visualização do perfil do paciente|[#7](https://github.com/ES2-UFPI/Healthway/issues/7)|7|
 |**PB-5: Gerenciaremento de planos alimentares**|Modelagem do banco de dados para guardar os planos alimentares|[#3](https://github.com/ES2-UFPI/Healthway/issues/3)|7|
 |**PB-5: Gerenciaremento de planos alimentares**|Criação das classes básicas dos planos alimentares|[#11](https://github.com/ES2-UFPI/Healthway/issues/11)|7|
-|**PB-5: Gerenciaremento de planos alimentares**|Criação da interface para o gerenciamento de planos alimentares||15|
-|**PB-6: Acompanhamento de Planos Alimentares**|Criação da interface para o acompanhamento do plano alimentar||10|
+|**PB-5: Gerenciaremento de planos alimentares**|Criação da interface para o gerenciamento de planos alimentares|[#12](https://github.com/ES2-UFPI/Healthway/issues/12)|15|
+|**PB-6: Acompanhamento de Planos Alimentares**|Criação da interface para o acompanhamento do plano alimentar|[#13](https://github.com/ES2-UFPI/Healthway/issues/13)|10|
