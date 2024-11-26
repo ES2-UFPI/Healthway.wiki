@@ -4,7 +4,7 @@
 |:-------------|:---------|
 |**Data de início**| 14/11/2024|
 |**Data do fim**| 28/11/2024|
-|**Total de pontos**| 80|
+|**Total de pontos**| 117|
 |**Duração**| 14 dias|
 |**Líder**| [Lucas Herlon](https://github.com/lucasherlon)|
 
