@@ -28,6 +28,6 @@
 |**PB-5: Gerenciamento de planos alimentares**|Criação das classes básicas dos alimentos|[#23](https://github.com/ES2-UFPI/Healthway/issues/23) [#25](https://github.com/ES2-UFPI/Healthway/issues/25)|3|X|
 |**PB-5: Gerenciamento de planos alimentares**|Criação da interface para o gerenciamento de planos alimentares|[#12](https://github.com/ES2-UFPI/Healthway/issues/12)|15||
 |**PB-6: Acompanhamento de Planos Alimentares**|Criação da interface para o acompanhamento do plano alimentar|[#13](https://github.com/ES2-UFPI/Healthway/issues/13)|10||
-|**PB-7: Estrutura e design básicos**|Criação do design básico|[#14](https://github.com/ES2-UFPI/Healthway/issues/14)|12||
+|**PB-7: Estrutura e design básicos**|Criação do design básico|[#14](https://github.com/ES2-UFPI/Healthway/issues/14)|12|X|
 |**PB-7: Estrutura e design básicos**|Estabelecimento do ambiente de desenvolvimento|[#8](https://github.com/ES2-UFPI/Healthway/issues/8)|3|X|
 |**PB-7: Estrutura e design básicos**|Dashboard inicial|[#15](https://github.com/ES2-UFPI/Healthway/issues/15)|3|X|
