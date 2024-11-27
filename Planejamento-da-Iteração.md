@@ -39,4 +39,4 @@
 |**Iury Filho**| xxxxxxx | xxxxxxx |
 |**Kauã Marques**| xxxxxxx | xxxxxxx |
 |**Lemuel Cavalcante**| xxxxxx | xxxxxx |
-|**Lucas Herlon**| Preparação do ambiente de desenvolvimento e do banco de dados (firestone); criação de classes, controllers e rotas no backend para nutricionista e paciente; criação de tabelas no banco de dados para nutricionista e paciente. | xxxxxx |
+|**Lucas Herlon**| Preparação do ambiente de desenvolvimento e do banco de dados (firestone); criação de classes, controllers e rotas no backend para nutricionista e paciente; criação de tabelas no banco de dados para nutricionista e paciente. | 1 |
