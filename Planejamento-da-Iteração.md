@@ -1,4 +1,4 @@
-# Planejamento das Sprints
+# Planejamento da Iteração
 ## Informações da sprint
 | **Descrição**| **Valor**|
 |:-------------|:---------|
@@ -31,3 +31,12 @@
 |**PB-7: Estrutura e design básicos**|Criação do design básico|[#14](https://github.com/ES2-UFPI/Healthway/issues/14)|12|X|
 |**PB-7: Estrutura e design básicos**|Estabelecimento do ambiente de desenvolvimento|[#8](https://github.com/ES2-UFPI/Healthway/issues/8)|3|X|
 |**PB-7: Estrutura e design básicos**|Dashboard inicial|[#15](https://github.com/ES2-UFPI/Healthway/issues/15)|3|X|
+
+## Avaliação da equipe
+| **Membro da equipe**| **Atividades realizadas**| **Pontos** |
+ |:-------------|:---------------|:------------|
+|**Davi do Nascimento**| xxxxxx | xxxxxx |
+|**Iury Filho**| xxxxxxx | xxxxxxx |
+|**Kauã Marques**| xxxxxxx | xxxxxxx |
+|**Lemuel Cavalcante**| xxxxxx | xxxxxx |
+|**Lucas Herlon**| Preparação do ambiente de desenvolvimento e do banco de dados, criação de classes e controllers no backend | xxxxxx |
