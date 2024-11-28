@@ -37,6 +37,6 @@
  |:-------------|:---------------|:------------|
 |**Davi do Nascimento**| xxxxxx | 1 |
 |**Iury Filho**| xxxxxxx | 1 |
-|**Kauã Marques**| xxxxxxx | 1 |
+|**Kauã Marques**| Preparação do design básico no figma; criação da identidade visual do aplicativo (logo marca, cores, etc); criação das telas do paciente. | 1 |
 |**Lemuel Cavalcante**| xxxxxx | 1 |
 |**Lucas Herlon**| Preparação do ambiente de desenvolvimento e do banco de dados (firestore); criação de classes, controllers e rotas no backend para nutricionista e paciente; criação de tabelas no banco de dados para nutricionista e paciente. | 1 |
