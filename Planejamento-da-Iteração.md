@@ -35,7 +35,7 @@
 ## Avaliação da equipe
 | **Membro da equipe**| **Atividades realizadas**| **Pontos** |
  |:-------------|:---------------|:------------|
-|**Davi do Nascimento**| xxxxxx | 1 |
+|**Davi do Nascimento**| Auxílio na criação de tabelas no banco de dados para Alimento, Refeição e Paciente; Criação de classes, controllers e rotas no backend para alimento e refeição. | 1 |
 |**Iury Filho**| xxxxxxx | 1 |
 |**Kauã Marques**| Preparação do design básico no figma; criação da identidade visual do aplicativo (logo marca, cores, etc); criação das telas do paciente. | 1 |
 |**Lemuel Cavalcante**| xxxxxx | 1 |
