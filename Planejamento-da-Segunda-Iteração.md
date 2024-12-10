@@ -3,8 +3,8 @@
 | **Descrição**| **Valor**|
 |:-------------|:---------|
 |**Data de início**| 10/12/2024|
-|**Data do fim**| 28/11/2024|
-|**Total de pontos**| 117|
+|**Data do fim**| **/**/2024|
+|**Total de pontos**| ***|
 |**Duração**| ****|
 |**Líder**| [Iury Filho](https://github.com/iuryFilho)|
 
