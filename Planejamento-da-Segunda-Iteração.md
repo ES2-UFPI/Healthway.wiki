@@ -6,11 +6,10 @@
 |**Data do fim**| 07/01/2024|
 |**Total de pontos**| ***|
 |**Duração**| 28 dias |
-|**Líder**| [Iury Filho](https://github.com/iuryFilho)|
+|**Líder**| [Iury Filho](https://github.com/iuryFilho) |
 
 |**Backlog item**|**Atividade**|**Issues**|**Pontos**|**Finalizada**|
 |:---------------|:------------|:--------:|:--------:|:------------:|
-|**PB-1: Listagem de nutricionistas**|Modelagem do banco de dados para guardar os dados dos nutricionistas|[#2](https://github.com/ES2-UFPI/Healthway/issues/2)|4|X|
 |**PB-1: Listagem de nutricionistas**|Criação das classes básicas dos nutricionistas|[#9](https://github.com/ES2-UFPI/Healthway/issues/9) [#18](https://github.com/ES2-UFPI/Healthway/issues/18)|5|X|
 |**PB-1: Listagem de nutricionistas**|Criar a interface de listagem dos nutricionistas|[#4](https://github.com/ES2-UFPI/Healthway/issues/4)|7||
 |**PB-2: Visualização do perfil do nutricionista**|Criar a interface para a visualização dos nutricionistas|[#5](https://github.com/ES2-UFPI/Healthway/issues/5)|6||
