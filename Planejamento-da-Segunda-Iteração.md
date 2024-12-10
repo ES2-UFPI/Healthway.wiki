@@ -4,7 +4,7 @@
 |:-------------|:---------|
 |**Data de início**| 10/12/2024|
 |**Data do fim**| 07/01/2024|
-|**Total de pontos**| ***|
+|**Total de pontos**| 59|
 |**Duração**| 28 dias |
 |**Líder**| [Iury Filho](https://github.com/iuryFilho) |
 
@@ -12,17 +12,17 @@
 
 Backlog item | Atividade | Issues | Pontos | Finalizada
 -- | -- | -- | -- | --
-PB-8: Cadastro de Planos Alimentares | Criação da interface para cadastro de planos alimentares |   |   |  
-PB-9: Edição de Planos Alimentares | Criação da interface para edição de planos alimentares |   |   |  
-PB-10: Gerenciamento de Refeições | Criação da interface para gerenciamento de refeições nos planos alimentares |   |   |  
-PB-11: Acompanhamento de Planos Alimentares | Criação da interface para acompanhamento do plano alimentar pelo paciente |   |   |  
-PB-12: Listagem de Nutricionistas | Criação da interface para listagem de nutricionistas disponíveis |   |   |  
-PB-13: Visualização do Perfil do Nutricionista | Criação da interface para visualização do perfil completo do nutricionista |   |   |  
-PB-14: Lista de Pacientes do Nutricionista | Criação da interface para exibir a lista de pacientes do nutricionista |   |   |  
-PB-15: Visualização do Perfil do Paciente | Criação da interface para visualização do perfil detalhado do paciente |   |   |  
-PB-16: Gerenciamento de Dados Físicos | Criação da interface para registro e atualização de dados físicos do paciente |   |   |  
-PB-17: Dashboard do Paciente | Criação da interface para o dashboard do paciente |   |   |  
-PB-17: Dashboard do Paciente | Implementação de gráficos e dados nutricionais no dashboard do paciente |   |   |  
+PB-8: Cadastro de Planos Alimentares | Criação da interface para cadastro de planos alimentares |   | 6 |  
+PB-9: Edição de Planos Alimentares | Criação da interface para edição de planos alimentares |   | 4 |  
+PB-10: Gerenciamento de Refeições | Criação da interface para gerenciamento de refeições nos planos alimentares |   | 8 |  
+PB-11: Acompanhamento de Planos Alimentares | Criação da interface para acompanhamento do plano alimentar pelo paciente |   | 5 |  
+PB-12: Listagem de Nutricionistas | Criação da interface para listagem de nutricionistas disponíveis |   | 5 |  
+PB-13: Visualização do Perfil do Nutricionista | Criação da interface para visualização do perfil completo do nutricionista |   | 4 |  
+PB-14: Lista de Pacientes do Nutricionista | Criação da interface para exibir a lista de pacientes do nutricionista |   | 5 |  
+PB-15: Visualização do Perfil do Paciente | Criação da interface para visualização do perfil detalhado do paciente |   | 4 |  
+PB-16: Gerenciamento de Dados Físicos | Criação da interface para registro e atualização de dados físicos do paciente |   | 4 |  
+PB-17: Dashboard do Paciente | Criação da interface para o dashboard do paciente |   | 6 |  
+PB-17: Dashboard do Paciente | Implementação de gráficos e dados nutricionais no dashboard do paciente |   | 8 |  
 
 
 </body></html>
