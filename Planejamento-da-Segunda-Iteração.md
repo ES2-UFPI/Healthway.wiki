@@ -3,9 +3,9 @@
 | **Descrição**| **Valor**|
 |:-------------|:---------|
 |**Data de início**| 10/12/2024|
-|**Data do fim**| **/**/2024|
+|**Data do fim**| 07/01/2024|
 |**Total de pontos**| ***|
-|**Duração**| ****|
+|**Duração**| 28 dias |
 |**Líder**| [Iury Filho](https://github.com/iuryFilho)|
 
 |**Backlog item**|**Atividade**|**Issues**|**Pontos**|**Finalizada**|
@@ -40,3 +40,5 @@
 |**Kauã Marques**| ************************************* | 1 |
 |**Lemuel Cavalcante**| ************************************* | 1 |
 |**Lucas Herlon**| ************************************* | 1 |
+
+
