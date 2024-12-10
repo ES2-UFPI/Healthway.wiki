@@ -1,12 +1,12 @@
-# Planejamento da Iteração
+# Planejamento da Iteração II
 ## Informações da sprint
 | **Descrição**| **Valor**|
 |:-------------|:---------|
-|**Data de início**| 14/11/2024|
+|**Data de início**| 10/12/2024|
 |**Data do fim**| 28/11/2024|
 |**Total de pontos**| 117|
-|**Duração**| 14 dias|
-|**Líder**| [Lucas Herlon](https://github.com/lucasherlon)|
+|**Duração**| ****|
+|**Líder**| [Iury Filho](https://github.com/iuryFilho)|
 
 |**Backlog item**|**Atividade**|**Issues**|**Pontos**|**Finalizada**|
 |:---------------|:------------|:--------:|:--------:|:------------:|
