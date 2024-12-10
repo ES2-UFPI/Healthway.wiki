@@ -13,9 +13,9 @@
 Backlog item | Atividade | Issues | Pontos | Finalizada
 -- | -- | -- | -- | --
 PB-8: Cadastro de Planos Alimentares | Criação da interface para cadastro de planos alimentares |   | 6 |  
-PB-9: Edição de Planos Alimentares | Criação da interface para edição de planos alimentares | #36 | 4 |  
-PB-10: Gerenciamento de Refeições | Criação da interface para gerenciamento de refeições nos planos alimentares | #36  | 8 |  
-PB-11: Acompanhamento de Planos Alimentares | Criação da interface para acompanhamento do plano alimentar pelo paciente | #36 | 5 |  
+PB-9: Edição de Planos Alimentares | Criação da interface para edição de planos alimentares | [#36](https://github.com/ES2-UFPI/Healthway/issues/36) | 4 |  
+PB-10: Gerenciamento de Refeições | Criação da interface para gerenciamento de refeições nos planos alimentares | [#36](https://github.com/ES2-UFPI/Healthway/issues/36)  | 8 |  
+PB-11: Acompanhamento de Planos Alimentares | Criação da interface para acompanhamento do plano alimentar pelo paciente | [#36](https://github.com/ES2-UFPI/Healthway/issues/36) | 5 |  
 PB-12: Listagem de Nutricionistas | Criação da interface para listagem de nutricionistas disponíveis |   | 5 |  
 PB-13: Visualização do Perfil do Nutricionista | Criação da interface para visualização do perfil completo do nutricionista |   | 4 |  
 PB-14: Lista de Pacientes do Nutricionista | Criação da interface para exibir a lista de pacientes do nutricionista |   | 5 |  
