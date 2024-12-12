@@ -38,9 +38,7 @@
 | PB25: Cadastro de Nutricionistas | Configuração do banco de dados Firebase para armazenar informações dos nutricionistas | | 5 | |
 | PB25: Cadastro de Nutricionistas | Criação da tela de cadastro no Flutter para nutricionistas | | 5 | |
 | PB25: Cadastro de Nutricionistas | Validação de dados no formulário de cadastro (e.g., CRN, e-mail, senha, etc.) | | 4 | |
-| PB25: Cadastro de Nutricionistas | Implementação de envio de e-mail de confirmação no Firebase após cadastro | | 6 | |
 
-Você pode copiar essa tabela e colar diretamente no arquivo markdown ou na página wiki do GitHub.
 ## Avaliação da equipe
 | **Membro da equipe**| **Atividades realizadas**| **Pontos** |
  |:-------------|:---------------|:------------|
