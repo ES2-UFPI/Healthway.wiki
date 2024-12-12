@@ -21,23 +21,23 @@
 | PB10: Gerenciamento de Dados Físicos | Criação da interface para registro e atualização de dados físicos do paciente | | 4 |  |
 | PB11: Dashboard do Paciente | Criação da interface para o dashboard do paciente | | 6 | |
 | PB11: Dashboard do Paciente | Implementação de gráficos e dados nutricionais no dashboard do paciente | | 8 | |
-| PB12: Solicitação de Consultas | Criação da interface para solicitação de consultas por pacientes | | 6 | |
-| PB13: Aceitação de Consultas | Criação da interface para aceitação ou recusa de solicitações de consultas pelos nutricionistas | | 6 | |
-| PB16: Autenticação de Pacientes | Configuração inicial do Firebase Authentication para login de pacientes | | 4 | |
-| PB16: Autenticação de Pacientes | Criação de endpoints no backend (Node.js) para autenticação de pacientes | | 5 | |
-| PB16: Autenticação de Pacientes | Implementação de autenticação com Google e e-mail/senha no frontend (Flutter) | | 6 | |
-| PB16: Autenticação de Pacientes | Implementação de mensagens de erro claras e personalizadas no login | | 4 | |
-| PB16: Autenticação de Pacientes | Implementação de recuperação de senha usando Firebase | | 5 | |
-| PB17: Autenticação de Nutricionistas | Configuração inicial do Firebase Authentication para login de nutricionistas | | 4 | |
-| PB17: Autenticação de Nutricionistas | Criação de endpoints no backend (Node.js) para autenticação de nutricionistas | | 5 | |
-| PB17: Autenticação de Nutricionistas | Implementação de autenticação com e-mail/senha no frontend (Flutter) | | 6 | |
-| PB17: Autenticação de Nutricionistas | Implementação de validação do CRN no cadastro de nutricionistas | | 6 | |
-| PB23: Cadastro de Pacientes | Configuração do banco de dados Firebase para armazenar informações dos pacientes | | 5 | |
-| PB23: Cadastro de Pacientes | Criação da tela de cadastro no Flutter para pacientes | | 5 | |
-| PB23: Cadastro de Pacientes | Validação de dados no formulário de cadastro (e.g., e-mail, senha, etc.) | | 4 | |
-| PB25: Cadastro de Nutricionistas | Configuração do banco de dados Firebase para armazenar informações dos nutricionistas | | 5 | |
-| PB25: Cadastro de Nutricionistas | Criação da tela de cadastro no Flutter para nutricionistas | | 5 | |
-| PB25: Cadastro de Nutricionistas | Validação de dados no formulário de cadastro (e.g., CRN, e-mail, senha, etc.) | | 4 | |
+| PB12: Solicitação de Consultas | Criação da interface para solicitação de consultas por pacientes | |  | |
+| PB13: Aceitação de Consultas | Criação da interface para aceitação ou recusa de solicitações de consultas pelos nutricionistas | |  | |
+| PB16: Autenticação de Pacientes | Configuração inicial do Firebase Authentication para login de pacientes | |  | |
+| PB16: Autenticação de Pacientes | Criação de endpoints no backend (Node.js) para autenticação de pacientes | |  | |
+| PB16: Autenticação de Pacientes | Implementação de autenticação com Google e e-mail/senha no frontend (Flutter) | |  | |
+| PB16: Autenticação de Pacientes | Implementação de mensagens de erro claras e personalizadas no login | |  | |
+| PB16: Autenticação de Pacientes | Implementação de recuperação de senha usando Firebase | |  | |
+| PB17: Autenticação de Nutricionistas | Configuração inicial do Firebase Authentication para login de nutricionistas | |  | |
+| PB17: Autenticação de Nutricionistas | Criação de endpoints no backend (Node.js) para autenticação de nutricionistas | |  | |
+| PB17: Autenticação de Nutricionistas | Implementação de autenticação com e-mail/senha no frontend (Flutter) | |  | |
+| PB17: Autenticação de Nutricionistas | Implementação de validação do CRN no cadastro de nutricionistas | |  | |
+| PB23: Cadastro de Pacientes | Configuração do banco de dados Firebase para armazenar informações dos pacientes | |  | |
+| PB23: Cadastro de Pacientes | Criação da tela de cadastro no Flutter para pacientes | |  | |
+| PB23: Cadastro de Pacientes | Validação de dados no formulário de cadastro (e.g., e-mail, senha, etc.) | |  | |
+| PB25: Cadastro de Nutricionistas | Configuração do banco de dados Firebase para armazenar informações dos nutricionistas | |  | |
+| PB25: Cadastro de Nutricionistas | Criação da tela de cadastro no Flutter para nutricionistas | |  | |
+| PB25: Cadastro de Nutricionistas | Validação de dados no formulário de cadastro (e.g., CRN, e-mail, senha, etc.) | |  | |
 
 ## Avaliação da equipe
 | **Membro da equipe**| **Atividades realizadas**| **Pontos** |
