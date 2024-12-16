@@ -9,7 +9,7 @@
 |**Líder**| [Iury Filho](https://github.com/iuryFilho) |
 
 | Backlog item | Atividade | Issues | Pontos | Finalizada |
-|--------------|-----------|--------|--------|------------|
+|--------------|-----------|:------:|:------:|:----------:|
 | PB1: Cadastro de Planos Alimentares | Criação da interface para cadastro de planos alimentares |   | 6 |   |
 | PB2: Edição de Planos Alimentares | Criação da interface para edição de planos alimentares | [#36](https://github.com/ES2-UFPI/Healthway/issues/36) | 4 |   |
 | PB3: Gerenciamento de Refeições | Criação da interface para gerenciamento de refeições nos planos alimentares | [#36](https://github.com/ES2-UFPI/Healthway/issues/36)  | 8 |   |
