@@ -4,7 +4,7 @@
 |:-------------|:---------|
 |**Data de início**| 10/12/2024|
 |**Data do fim**| 07/01/2024|
-|**Total de pontos**| 116 |
+|**Total de pontos**| 112 |
 |**Duração**| 28 dias |
 |**Líder**| [Iury Filho](https://github.com/iuryFilho) |
 
@@ -23,11 +23,11 @@
 | PB11: Dashboard do Paciente | Implementação de gráficos e dados nutricionais no dashboard do paciente | | 8 | |
 | PB12: Solicitação de Consultas | Criação da interface para solicitação de consultas por pacientes | | 4 | |
 | PB13: Aceitação de Consultas | Criação da interface para aceitação ou recusa de solicitações de consultas pelos nutricionistas | | 4 | |
-| PB16: Autenticação de Pacientes | Configuração inicial do Firebase Authentication para login de pacientes | | 3 | |
+| PB16: Autenticação de Pacientes | Configuração inicial do Firebase Authentication para login de pacientes | | 1 | |
 | PB16: Autenticação de Pacientes | Criação de endpoints para autenticação de pacientes | | 4 | |
 | PB16: Autenticação de Pacientes | Implementação de autenticação com e-mail/senha no frontend | | 4 | |
 | PB16: Autenticação de Pacientes | Implementação de recuperação de senha usando Firebase | | 2 | |
-| PB17: Autenticação de Nutricionistas | Configuração inicial do Firebase Authentication para login de nutricionistas | | 3 | |
+| PB17: Autenticação de Nutricionistas | Configuração inicial do Firebase Authentication para login de nutricionistas | | 1 | |
 | PB17: Autenticação de Nutricionistas | Criação de endpoints para autenticação de nutricionistas | | 4 | |
 | PB17: Autenticação de Nutricionistas | Implementação de autenticação com e-mail/senha no frontend | | 4 | |
 | PB17: Autenticação de Nutricionistas | Implementação de validação do CRN de nutricionistas | | 7 | |
