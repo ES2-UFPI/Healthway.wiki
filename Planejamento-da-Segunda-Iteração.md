@@ -4,7 +4,7 @@
 |:-------------|:---------|
 |**Data de início**| 10/12/2024|
 |**Data do fim**| 07/01/2024|
-|**Total de pontos**| 59|
+|**Total de pontos**| 116 |
 |**Duração**| 28 dias |
 |**Líder**| [Iury Filho](https://github.com/iuryFilho) |
 
