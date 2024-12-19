@@ -24,17 +24,7 @@
 | PB12: Solicitação de Consultas | Criação da interface para solicitação de consultas por pacientes | | 4 | |
 | PB13: Aceitação de Consultas | Criação da interface para aceitação ou recusa de solicitações de consultas pelos nutricionistas | | 4 | |
 | PB16: Autenticação de Pacientes | Configuração inicial do Firebase Authentication para login de pacientes | | 1 | X |
-| PB16: Autenticação de Pacientes | Criação de endpoints para autenticação de pacientes | | 4 | |
-| PB16: Autenticação de Pacientes | Implementação de autenticação com e-mail/senha no frontend | | 4 | |
-| PB16: Autenticação de Pacientes | Implementação de recuperação de senha usando Firebase | | 2 | |
 | PB17: Autenticação de Nutricionistas | Configuração inicial do Firebase Authentication para login de nutricionistas | | 1 | X |
-| PB17: Autenticação de Nutricionistas | Criação de endpoints para autenticação de nutricionistas | | 4 | |
-| PB17: Autenticação de Nutricionistas | Implementação de autenticação com e-mail/senha no frontend | | 4 | |
-| PB17: Autenticação de Nutricionistas | Implementação de validação do CRN de nutricionistas | | 7 | |
-| PB23: Cadastro de Pacientes | Criação da tela de cadastro para pacientes | | 5 | |
-| PB23: Cadastro de Pacientes | Validação de dados no formulário de cadastro (e.g., e-mail, senha, etc.) | | 4 | |
-| PB25: Cadastro de Nutricionistas | Criação da tela de cadastro para nutricionistas | | 5 | |
-| PB25: Cadastro de Nutricionistas | Validação de dados no formulário de cadastro (e.g., CRN, e-mail, senha, etc.) | | 4 | |
 
 ## Avaliação da equipe
 | **Membro da equipe**| **Atividades realizadas**| **Pontos** |
