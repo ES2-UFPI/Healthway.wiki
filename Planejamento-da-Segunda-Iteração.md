@@ -29,11 +29,11 @@
 ## Avaliação da equipe
 | **Membro da equipe**| **Atividades realizadas**| **Pontos** |
  |:-------------|:---------------|:------------|
-|**Davi do Nascimento**| ************************************* | # |
-|**Iury Filho**| ************************************* | # |
-|**Kauã Marques**| ************************************* | # |
-|**Lemuel Cavalcante**| ************************************* | # |
-|**Lucas Herlon**| ************************************* | # |
+|**Davi do Nascimento**|  | 1 |
+|**Iury Filho**|  | 1 |
+|**Kauã Marques**|  | 1 |
+|**Lemuel Cavalcante**|  | 1 |
+|**Lucas Herlon**|  | 1 |
 
 
 
