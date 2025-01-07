@@ -10,7 +10,7 @@
 
 | Backlog item | Atividade | Issues | Pontos | Finalizada |
 |--------------|-----------|:------:|:------:|:----------:|
-| PB1: Cadastro de Planos Alimentares | Criação da interface para cadastro de planos alimentares |   | 6 |   |
+| PB1: Cadastro de Planos Alimentares | Criação da interface para cadastro de planos alimentares |  | 6 |   |
 | PB2: Edição de Planos Alimentares | Criação da interface para edição de planos alimentares |  | 4 |   |
 | PB3: Gerenciamento de Refeições | Criação da interface para gerenciamento de refeições nos planos alimentares |   | 8 |   |
 | PB4: Acompanhamento de Planos Alimentares | Criação da interface para acompanhamento do plano alimentar pelo paciente |  | 5 | X |
@@ -28,12 +28,21 @@
 
 ## Avaliação da equipe
 | **Membro da equipe**| **Atividades realizadas**| **Pontos** |
- |:-------------|:---------------|:------------|
+|:-------------|:---------------|:------------|
 |**Davi do Nascimento**| Coloquei os dados dos alimentos no banco de dados, crie métodos para buscar os alimentos por categoria, criei testes para a tela de dashboard do paciente| 1 |
 |**Iury Filho**| Criei testes para os controllers da API e implementei a integração contínua usando o github actions | 1 |
 |**Kauã Marques**|  | 1 |
 |**Lemuel Cavalcante**|  | 1 |
 |**Lucas Herlon**| Implementação de novos endpoints na API para a busca de alimentos e busca por nutricionistas. Criação de estrutura básica de testes.  | 1 |
+
+## Issues de Teste
+| **Membro da equipe**| **Issue**|
+|:-------------|:--------------:|
+|**Davi do Nascimento**| [#60](https://github.com/ES2-UFPI/Healthway/issues/60) |
+|**Iury Filho**| [#56](https://github.com/ES2-UFPI/Healthway/issues/56) |
+|**Kauã Marques**|  |
+|**Lemuel Cavalcante**|  |
+|**Lucas Herlon**| [#53]( https://github.com/ES2-UFPI/Healthway/issues/53) |
 
 
 
