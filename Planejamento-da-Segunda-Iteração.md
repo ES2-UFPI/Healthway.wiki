@@ -29,7 +29,7 @@
 ## Avaliação da equipe
 | **Membro da equipe**| **Atividades realizadas**| **Pontos** |
  |:-------------|:---------------|:------------|
-|**Davi do Nascimento**| coloquei os dados dos alimentos no banco de dados, crie métodos para buscar os alimentos por categoria, crie testes para a tela de dashboard do paciente| 1 |
+|**Davi do Nascimento**| Coloquei os dados dos alimentos no banco de dados, crie métodos para buscar os alimentos por categoria, crie testes para a tela de dashboard do paciente| 1 |
 |**Iury Filho**|  | 1 |
 |**Kauã Marques**|  | 1 |
 |**Lemuel Cavalcante**|  | 1 |
