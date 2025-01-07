@@ -33,7 +33,7 @@
 |**Iury Filho**|  | 1 |
 |**Kauã Marques**|  | 1 |
 |**Lemuel Cavalcante**|  | 1 |
-|**Lucas Herlon**|  | 1 |
+|**Lucas Herlon**| Implementação de novos endpoints na API para a busca de alimentos e busca por nutricionistas. Criação de estrutura básica de testes.  | 1 |
 
 
 
