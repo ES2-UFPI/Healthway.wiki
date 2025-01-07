@@ -29,10 +29,10 @@
 ## Avaliação da equipe
 | **Membro da equipe**| **Atividades realizadas**| **Pontos** |
 |:-------------|:---------------|:------------|
-|**Davi do Nascimento**| Coloquei os dados dos alimentos no banco de dados, crie métodos para buscar os alimentos por categoria, criei testes para a tela de dashboard do paciente| 1 |
-|**Iury Filho**| Criei testes para os controllers da API e implementei a integração contínua usando o github actions | 1 |
-|**Kauã Marques**|  | 1 |
-|**Lemuel Cavalcante**|  | 1 |
+|**Davi do Nascimento**| Coloquei os dados dos alimentos no banco de dados, criei métodos para buscar os alimentos por categoria, criei testes para a tela de dashboard do paciente. | 1 |
+|**Iury Filho**| Criei testes para os controllers da API e implementei a integração contínua usando o github actions. | 1 |
+|**Kauã Marques**| Criei telas para o front-end. | 1 |
+|**Lemuel Cavalcante**| Criei telas para o front-end. | 1 |
 |**Lucas Herlon**| Implementação de novos endpoints na API para a busca de alimentos e busca por nutricionistas. Criação de estrutura básica de testes.  | 1 |
 
 ## Issues de Teste
