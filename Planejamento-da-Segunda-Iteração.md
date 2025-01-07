@@ -29,7 +29,7 @@
 ## Avaliação da equipe
 | **Membro da equipe**| **Atividades realizadas**| **Pontos** |
  |:-------------|:---------------|:------------|
-|**Davi do Nascimento**|  | 1 |
+|**Davi do Nascimento**| coloquei os dados dos alimentos no banco de dados,  | 1 |
 |**Iury Filho**|  | 1 |
 |**Kauã Marques**|  | 1 |
 |**Lemuel Cavalcante**|  | 1 |
