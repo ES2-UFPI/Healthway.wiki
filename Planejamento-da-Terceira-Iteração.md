@@ -1,0 +1,20 @@
+# Planejamento da Iteração II
+## Informações da sprint
+| **Descrição**| **Valor**|
+|:-------------|:---------|
+|**Data de início**| 14/01/2025|
+|**Data do fim**| 21/01/2025|
+|**Total de pontos**| 0 |
+|**Duração**| 7 dias |
+|**Líder**| [Kauã](https://github.com/Keyone123) |
+
+| Backlog item | Atividade | Issues | Pontos | Finalizada |
+|--------------|-----------|:------:|:------:|:----------:|
+| PB1: Cadastro de Planos Alimentares | Criação da interface para cadastro de planos alimentares |  | 6 |   |
+| PB2: Edição de Planos Alimentares | Criação da interface para edição de planos alimentares |  | 4 |   |
+| PB3: Gerenciamento de Refeições | Criação da interface para gerenciamento de refeições nos planos alimentares |   | 8 |   |
+| PB3: Gerenciamento de Refeições | Criação da interface para busca por alimentos | | 2 |  |
+| PB4: Acompanhamento de Planos Alimentares | Criação da interface para acompanhamento do plano alimentar pelo paciente |  | 5 |  |
+| PB9: Visualização do Perfil do Paciente | Criação da interface para visualização do perfil detalhado do paciente | | 4 |  |
+| PB5: Estrutura Inicial e Design Básico | Implementar o padrão de projeto Facade | | 6 |  |
+| PB5: Estrutura Inicial e Design Básico | Implementar o padrão de projeto Chain of Responsibility| | 5 |  |
