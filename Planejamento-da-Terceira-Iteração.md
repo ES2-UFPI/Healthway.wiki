@@ -1,4 +1,4 @@
-# Planejamento da Iteração II
+# Planejamento da Iteração III
 ## Informações da sprint
 | **Descrição**| **Valor**|
 |:-------------|:---------|
