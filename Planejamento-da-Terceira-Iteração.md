@@ -17,4 +17,4 @@
 | PB4: Acompanhamento de Planos Alimentares | Criação da interface para acompanhamento do plano alimentar pelo paciente |  | 5 |  |
 | PB9: Visualização do Perfil do Paciente | Criação da interface para visualização do perfil detalhado do paciente | | 4 |  |
 | PB5: Estrutura Inicial e Design Básico | Implementar o padrão de projeto Facade | [#65](https://github.com/ES2-UFPI/Healthway/issues/65) | 6 |  |
-| PB5: Estrutura Inicial e Design Básico | Implementar o padrão de projeto Chain of Responsibility| | 5 |  |
+| PB5: Estrutura Inicial e Design Básico | Implementar o padrão de projeto Chain of Responsibility| [#66](https://github.com/ES2-UFPI/Healthway/issues/66) | 5 |  |
