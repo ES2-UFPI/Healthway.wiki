@@ -10,8 +10,8 @@
 
 | Backlog item | Atividade | Issues | Pontos | Finalizada |
 |--------------|-----------|:------:|:------:|:----------:|
-| PB1: Cadastro de Planos Alimentares | Criação da interface para cadastro de planos alimentares |  | 6 |   |
-| PB2: Edição de Planos Alimentares | Criação da interface para edição de planos alimentares |  | 4 |   |
+| PB1: Cadastro de Planos Alimentares | Criação da interface para cadastro de planos alimentares | #64 | 6 |   |
+| PB2: Edição de Planos Alimentares | Criação da interface para edição de planos alimentares | #64 | 4 |   |
 | PB3: Gerenciamento de Refeições | Criação da interface para gerenciamento de refeições nos planos alimentares |   | 8 |   |
 | PB3: Gerenciamento de Refeições | Criação da interface para busca por alimentos | | 2 |  |
 | PB4: Acompanhamento de Planos Alimentares | Criação da interface para acompanhamento do plano alimentar pelo paciente |  | 5 |  |
