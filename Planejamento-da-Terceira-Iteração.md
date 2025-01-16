@@ -4,7 +4,7 @@
 |:-------------|:---------|
 |**Data de início**| 14/01/2025|
 |**Data do fim**| 21/01/2025|
-|**Total de pontos**| 40 |
+|**Total de pontos**| 56 |
 |**Duração**| 7 dias |
 |**Líder**| [Kauã](https://github.com/Keyone123) |
 
