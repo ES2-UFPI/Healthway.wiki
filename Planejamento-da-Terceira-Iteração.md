@@ -18,5 +18,5 @@
 | PB9: Visualização do Perfil do Paciente | Criação da interface para visualização do perfil detalhado do paciente | [#](https://github.com/ES2-UFPI/Healthway/issues/) | 4 |  |
 | PB5: Estrutura Inicial e Design Básico | Implementar o padrão de projeto Facade | [#65](https://github.com/ES2-UFPI/Healthway/issues/65) | 6 |  |
 | PB5: Estrutura Inicial e Design Básico | Implementar o padrão de projeto Chain of Responsibility| [#66](https://github.com/ES2-UFPI/Healthway/issues/66) | 5 |  |
-| PB6: Gerenciamento de Refeições | Integração a API para listagem e busca da tabela de alimentos | [#66](https://github.com/ES2-UFPI/Healthway/issues/68) | 5 |  |
-| PB7: Gerenciamento de Refeições | Estilização e refatoração das telas de alimentos | [#66](https://github.com/ES2-UFPI/Healthway/issues/69) | 5 |  |
+| PB6: Gerenciamento de Refeições | Integração a API para listagem e busca da tabela de alimentos | [#68](https://github.com/ES2-UFPI/Healthway/issues/68) | 5 |  |
+| PB7: Gerenciamento de Refeições | Estilização e refatoração das telas de alimentos | [#69](https://github.com/ES2-UFPI/Healthway/issues/69) | 5 |  |
