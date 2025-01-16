@@ -4,7 +4,7 @@
 |:-------------|:---------|
 |**Data de início**| 14/01/2025|
 |**Data do fim**| 21/01/2025|
-|**Total de pontos**| 56 |
+|**Total de pontos**| 40 |
 |**Duração**| 7 dias |
 |**Líder**| [Kauã](https://github.com/Keyone123) |
 
@@ -18,5 +18,3 @@
 | PB9: Visualização do Perfil do Paciente | Criação da interface para visualização do perfil detalhado do paciente | [#](https://github.com/ES2-UFPI/Healthway/issues/) | 4 |  |
 | PB5: Estrutura Inicial e Design Básico | Implementar o padrão de projeto Facade | [#65](https://github.com/ES2-UFPI/Healthway/issues/65) | 6 |  |
 | PB5: Estrutura Inicial e Design Básico | Implementar o padrão de projeto Chain of Responsibility| [#66](https://github.com/ES2-UFPI/Healthway/issues/66) | 5 |  |
-| PB19: Sistema de Chat | Criação do sistema de chat | [#](https://github.com/ES2-UFPI/Healthway/issues/) | 10 |  |
-| PB19: Sistema de Chat | Criação da interface para o chat | [#](https://github.com/ES2-UFPI/Healthway/issues/) | 6 |  |
