@@ -11,7 +11,7 @@
 | Backlog item | Atividade | Issues | Pontos | Finalizada |
 |--------------|-----------|:------:|:------:|:----------:|
 | PB1: Cadastro de Planos Alimentares | Criação da interface para cadastro de planos alimentares | [#64](https://github.com/ES2-UFPI/Healthway/issues/64), [#12](https://github.com/ES2-UFPI/Healthway/issues/12) | 5 |   |
-| PB2: Edição de Planos Alimentares | Criação da interface para edição de planos alimentares | [#64](https://github.com/ES2-UFPI/Healthway/issues/64), [#12](https://github.com/ES2-UFPI/Healthway/issues/12) | 5 |   |
+| PB2: Edição de Planos Alimentares | Criação da interface para edição de planos alimentares | [#64](https://github.com/ES2-UFPI/Healthway/issues/64), [#74](https://github.com/ES2-UFPI/Healthway/issues/74) | 5 |   |
 | PB3: Gerenciamento de Refeições | Criação da interface para gerenciamento de refeições nos planos alimentares | [#72](https://github.com/ES2-UFPI/Healthway/issues/72) | 8 |   |
 | PB3: Gerenciamento de Refeições | Criação da interface para busca por alimentos | [#73](https://github.com/ES2-UFPI/Healthway/issues/73) | 2 |  |
 | PB4: Acompanhamento de Planos Alimentares | Criação da interface para acompanhamento do plano alimentar pelo paciente | [#13](https://github.com/ES2-UFPI/Healthway/issues/13) | 5 |  |
