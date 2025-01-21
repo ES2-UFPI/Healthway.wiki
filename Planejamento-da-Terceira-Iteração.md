@@ -24,17 +24,17 @@
 ## Avaliação da equipe
 | **Membro da equipe**| **Atividades realizadas**| **Pontos** |
 |:-------------|:---------------|:------------|
-|**Davi do Nascimento**| Coloquei os dados dos alimentos no banco de dados, criei métodos para buscar os alimentos por categoria, criei testes para a tela de dashboard do paciente. | 1 |
-|**Iury Filho**| Criei testes para os controllers da API e implementei a integração contínua usando o github actions. | 1 |
-|**Kauã Marques**| Criei telas para o front-end. | 1 |
-|**Lemuel Cavalcante**| Criei telas para o front-end. | 1 |
-|**Lucas Herlon**| Implementação de novos endpoints na API para a busca de alimentos e busca por nutricionistas. Criação de estrutura básica de testes.  | 1 |
+|**Davi do Nascimento**|  | 1 |
+|**Iury Filho**|  | 1 |
+|**Kauã Marques**|  | 1 |
+|**Lemuel Cavalcante**|  | 1 |
+|**Lucas Herlon**|   | 1 |
 
 ## Issues de Teste
 | **Membro da equipe**| **Issue**|
 |:-------------|:--------------:|
-|**Davi do Nascimento**| [#60](https://github.com/ES2-UFPI/Healthway/issues/60) |
-|**Iury Filho**| [#56](https://github.com/ES2-UFPI/Healthway/issues/56) |
+|**Davi do Nascimento**| []() |
+|**Iury Filho**| []() |
 |**Kauã Marques**|  |
 |**Lemuel Cavalcante**|  |
-|**Lucas Herlon**| [#53]( https://github.com/ES2-UFPI/Healthway/issues/53) |
+|**Lucas Herlon**| []( ) |
