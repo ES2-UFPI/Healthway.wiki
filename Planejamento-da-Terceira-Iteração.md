@@ -27,7 +27,7 @@
 |**Davi do Nascimento**|  Teste para a tela de perfil de nutricionista e refatoração para a tela de chat| 1 |
 |**Iury Filho**|  | 1 |
 |**Kauã Marques**| Teste para o Dashboard do Nutricionista, Refatoração das telas de dashboard do paciente e nutricionista | 1 |
-|**Lemuel Cavalcante**|  | 1 |
+|**Lemuel Cavalcante**| Integração e estilização da tela de alimentos | 1 |
 |**Lucas Herlon**|  Criação de novos endpoints para alimentos, refatoração dos models de alimentos e criação de um service | 1 |
 
 ## Issues de Teste
