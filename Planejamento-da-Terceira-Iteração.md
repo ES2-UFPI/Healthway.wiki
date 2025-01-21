@@ -40,3 +40,12 @@
 |**Kauã Marques**|  |
 |**Lemuel Cavalcante**|  |
 |**Lucas Herlon**| []( ) |
+
+## Issues de Refatoração
+| **Membro da equipe**| **Issue**|
+|:-------------|:--------------:|
+|**Davi do Nascimento**| []() |
+|**Iury Filho**| []() |
+|**Kauã Marques**|  |
+|**Lemuel Cavalcante**|  |
+|**Lucas Herlon**| []( ) |
