@@ -20,8 +20,6 @@
 | PB5: Estrutura Inicial e Design Básico | Implementar o padrão de projeto Chain of Responsibility| [#66](https://github.com/ES2-UFPI/Healthway/issues/66) | 5 |  |
 | PB6: Gerenciamento de Refeições | Integração a API para listagem e busca da tabela de alimentos | [#68](https://github.com/ES2-UFPI/Healthway/issues/68) | 5 |  |
 | PB7: Gerenciamento de Refeições | Estilização e refatoração das telas de alimentos | [#69](https://github.com/ES2-UFPI/Healthway/issues/69) | 5 |  |
-|PB8: Refatoração das telas de dashboard do paciente e nutricionista| Refatoração das telas de dashboard| [#90](https://github.com/ES2-UFPI/Healthway/issues/90)|5| |
-|PB9: Teste para o Dashboard do Nutricionista| Criação de testes para o dashboard do nutricionista| [#89] (https://github.com/ES2-UFPI/Healthway/issues/89)|5| |
 
 ## Avaliação da equipe
 | **Membro da equipe**| **Atividades realizadas**| **Pontos** |
