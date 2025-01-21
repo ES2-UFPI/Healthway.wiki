@@ -30,7 +30,7 @@
 |**Iury Filho**|  | 1 |
 |**Kauã Marques**| Teste para o Dashboard do Nutricionista, Refatoração das telas de dashboard do paciente e nutricionista | 1 |
 |**Lemuel Cavalcante**|  | 1 |
-|**Lucas Herlon**|   | 1 |
+|**Lucas Herlon**|  Criação de novos endpoints para alimentos, refatoração dos models de alimentos e criação de um service | 1 |
 
 ## Issues de Teste
 | **Membro da equipe**| **Issue**|
@@ -48,4 +48,4 @@
 |**Iury Filho**| []() |
 |**Kauã Marques**|  |
 |**Lemuel Cavalcante**|  |
-|**Lucas Herlon**| []( ) |
+|**Lucas Herlon**| [#92](https://github.com/ES2-UFPI/Healthway/issues/92) |
