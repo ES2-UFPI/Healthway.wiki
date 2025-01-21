@@ -44,7 +44,7 @@
 ## Issues de Refatoração
 | **Membro da equipe**| **Issue**|
 |:-------------|:--------------:|
-|**Davi do Nascimento**| []() |
+|**Davi do Nascimento**| [#97](https://github.com/ES2-UFPI/Healthway/issues/97) |
 |**Iury Filho**| []() |
 |**Kauã Marques**|  |
 |**Lemuel Cavalcante**|  |
