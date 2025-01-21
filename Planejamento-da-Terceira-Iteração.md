@@ -45,5 +45,5 @@
 |**Davi do Nascimento**| [#97](https://github.com/ES2-UFPI/Healthway/issues/97) |
 |**Iury Filho**| []() |
 |**Kauã Marques**| [#90](https://github.com/ES2-UFPI/Healthway/issues/90) |
-|**Lemuel Cavalcante**|  |
+|**Lemuel Cavalcante**| [#69](https://github.com/ES2-UFPI/Healthway/issues/69) |
 |**Lucas Herlon**| [#92](https://github.com/ES2-UFPI/Healthway/issues/92) |
