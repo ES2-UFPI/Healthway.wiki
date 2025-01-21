@@ -29,7 +29,7 @@
 |**Lucas Herlon**|  Criação de novos endpoints para alimentos, refatoração dos models de alimentos e criação de um service | 1 |
 
 ## Issues de Teste
-| **Membro da equipe**| **Issue**|
+| **Membro da equipe**| **Issues**|
 |:-------------|:--------------:|
 |**Davi do Nascimento**| [#91](https://github.com/ES2-UFPI/Healthway/issues/91) |
 |**Iury Filho**| [#80](https://github.com/ES2-UFPI/Healthway/issues/80), [#81](https://github.com/ES2-UFPI/Healthway/issues/81) |
@@ -38,10 +38,16 @@
 |**Lucas Herlon**| []( ) |
 
 ## Issues de Refatoração
-| **Membro da equipe**| **Issue**|
+| **Membro da equipe**| **Issues**|
 |:-------------|:--------------:|
 |**Davi do Nascimento**| [#97](https://github.com/ES2-UFPI/Healthway/issues/97) |
 |**Iury Filho**| [#65](https://github.com/ES2-UFPI/Healthway/issues/65) |
 |**Kauã Marques**| [#90](https://github.com/ES2-UFPI/Healthway/issues/90) |
 |**Lemuel Cavalcante**| [#69](https://github.com/ES2-UFPI/Healthway/issues/69) |
 |**Lucas Herlon**| [#92](https://github.com/ES2-UFPI/Healthway/issues/92) |
+
+## Padrões de Projeto Usados
+| **Padrão de Projeto**| **Issues**|
+|:-------------|:--------------:|
+|**Facade**| [#65](https://github.com/ES2-UFPI/Healthway/issues/65) |
+|**Services**| [#92](https://github.com/ES2-UFPI/Healthway/issues/92) |
