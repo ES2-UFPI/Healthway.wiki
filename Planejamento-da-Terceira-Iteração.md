@@ -47,7 +47,7 @@
 |**Lucas Herlon**| [#92](https://github.com/ES2-UFPI/Healthway/issues/92) |
 
 ## Padrões de Projeto Usados
-| **Padrão de Projeto**| **Issues**|
-|:-------------|:--------------:|
-|**Facade**| [#65](https://github.com/ES2-UFPI/Healthway/issues/65) |
-|**Services**| [#92](https://github.com/ES2-UFPI/Healthway/issues/92) |
+| **Padrão de Projeto**| **Issues**| **Uso**|
+|:-------------|:--------------:|:-------|
+|**Facade**| [#65](https://github.com/ES2-UFPI/Healthway/issues/65) | Une as classes de serviço do front em uma única classe. |
+|**Services**| [#92](https://github.com/ES2-UFPI/Healthway/issues/92) | Transfere as operações com o banco feitas pelos controllers para classes de serviço. |
