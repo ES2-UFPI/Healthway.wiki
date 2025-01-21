@@ -26,7 +26,7 @@
 ## Avaliação da equipe
 | **Membro da equipe**| **Atividades realizadas**| **Pontos** |
 |:-------------|:---------------|:------------|
-|**Davi do Nascimento**|  | 1 |
+|**Davi do Nascimento**|  Teste para a tela de perfil de nutricionista e refatoração para a tela de chat| 1 |
 |**Iury Filho**|  | 1 |
 |**Kauã Marques**| Teste para o Dashboard do Nutricionista, Refatoração das telas de dashboard do paciente e nutricionista | 1 |
 |**Lemuel Cavalcante**|  | 1 |
