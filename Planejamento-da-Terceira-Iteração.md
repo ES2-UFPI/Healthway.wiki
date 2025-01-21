@@ -33,7 +33,7 @@
 ## Issues de Teste
 | **Membro da equipe**| **Issue**|
 |:-------------|:--------------:|
-|**Davi do Nascimento**| []() |
+|**Davi do Nascimento**| [#91](https://github.com/ES2-UFPI/Healthway/issues/91) |
 |**Iury Filho**| []() |
 |**Kauã Marques**|  |
 |**Lemuel Cavalcante**|  |
